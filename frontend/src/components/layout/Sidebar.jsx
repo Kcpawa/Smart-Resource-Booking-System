@@ -51,7 +51,7 @@ export default function Sidebar({ onClose }) {
           <span className="sidebar-brand-name">SmartBook</span>
           <span className="sidebar-brand-tagline">Resource Booking</span>
         </div>
-        <button className="icon-button sidebar-close" onClick={onClose} aria-label="Close menu">
+        <button className="icon-button sidebar-close" onClick={onClose} aria-label="Hide menu" title="Hide menu">
           <Icon name="close" />
         </button>
       </div>
