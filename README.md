@@ -100,7 +100,7 @@ Smart_Resource_Booking_System/
 │   │   └── test_users.py
 │   ├── alembic.ini
 │   ├── requirements.txt                  Python dependencies (use this one)
-│   └── .env                              Local settings – not committed, see below
+│   └── .env                              Settings (database, JWT secret) – edit for your machine
 │
 ├── frontend/                             React application (Vite)
 │   ├── public/
@@ -179,7 +179,7 @@ Key constraints:
 
 ### 1. Backend
 
-Create `backend/.env`:
+`backend/.env` is included in the repository with development values. Edit it for your machine (at least the database password in `DATABASE_URL`, and a new `JWT_SECRET_KEY` for any real deployment):
 
 ```
 DATABASE_URL=postgresql+psycopg://postgres:<password>@localhost:5432/booking_system

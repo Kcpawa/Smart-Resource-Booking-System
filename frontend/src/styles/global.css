@@ -1327,7 +1327,6 @@ textarea.input {
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   gap: 40px;
   padding: 40px 48px;
   overflow: hidden;
@@ -1386,11 +1385,6 @@ textarea.input {
   flex-shrink: 0;
   background: rgba(255, 255, 255, 0.1);
   color: #fff;
-}
-
-.auth-brand-footer {
-  font-size: 13px;
-  color: var(--gray-400);
 }
 
 .auth-main {
@@ -2145,4 +2139,8 @@ textarea.input {
 .icon-choice:focus-visible {
   outline: none;
   box-shadow: var(--focus-ring);
+}
+
+.auth-brand-body {
+  margin-block: auto;
 }

@@ -29,7 +29,6 @@ export default function AuthLayout({ title, subtitle, children }) {
             ))}
           </ul>
         </div>
-        <span className="auth-brand-footer">Smart Resource Booking System</span>
       </aside>
 
       <main className="auth-main">
